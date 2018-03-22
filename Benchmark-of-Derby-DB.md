@@ -10,9 +10,9 @@
 
 * Load the DB
 
- ./oltpbenchmark -b tpcc -c config/derby_tpcc_config.xml --create=true --load=true
+  ./oltpbenchmark -b tpcc -c config/derby_tpcc_config.xml --create=true --load=true
 
 * Run load test
 
- ./oltpbenchmark -b tpcc -c config/derby_tpcc_config.xml --execute=true -s 5 -o outputfile
+  ./oltpbenchmark -b tpcc -c config/derby_tpcc_config.xml --execute=true -s 5 -o outputfile
 
